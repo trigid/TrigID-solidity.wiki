@@ -5,4 +5,4 @@
 **Getting Started**
 
 * Setting up Environment
-* Forking the Repository]
+* Forking the Repository
